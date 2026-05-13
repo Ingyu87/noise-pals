@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Nunito+Sans:wght@400;600;700&family=Plus+Jakarta+Sans:wght@700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Quicksand", sans-serif;
+  --font-body: "Nunito Sans", sans-serif;
+  --font-label: "Plus Jakarta Sans", sans-serif;
+
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f0f4f8;
+  --color-surface-container: #eaeef2;
+  --color-surface-container-high: #e4e9ed;
+  --color-surface-container-highest: #dfe3e7;
+  
+  --color-primary: #006c4f;
+  --color-primary-container: #76e3b8;
+  --color-on-primary-container: #006549;
+  
+  --color-secondary: #735c00;
+  --color-secondary-container: #fcd664;
+  --color-on-secondary-container: #745c00;
+  
+  --color-tertiary: #9e4042;
+  --color-tertiary-container: #ffbfbd;
+  --color-on-tertiary-container: #95393c;
+  
+  --color-error: #ba1a1a;
+  
+  --radius-lg: 2rem;
+  --radius-xl: 3rem;
+}
+
+@layer utilities {
+  .bubbly-shadow {
+    box-shadow: inset 0 -4px 0 rgba(0,0,0,0.1), 0 8px 16px -4px rgba(0,0,0,0.1);
+  }
+  
+  .inner-glow-white {
+    box-shadow: inset 0 2px 4px rgba(255,255,255,0.8);
+  }
+  
+  .squish-btn {
+    transition: all 0.1s ease;
+  }
+  
+  .squish-btn:active {
+    transform: translateY(2px);
+    box-shadow: inset 0 -2px 0 rgba(0,0,0,0.1), 0 4px 8px -2px rgba(0,0,0,0.1);
+  }
+}

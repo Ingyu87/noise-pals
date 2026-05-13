@@ -1,0 +1,8 @@
+{
+  "name": "NoisePals",
+  "description": "A kid-friendly classroom noise level monitor with 3D animal companions, streaks, and rewards.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
